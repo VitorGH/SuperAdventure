@@ -1,0 +1,17 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Engine
+{
+    public class NumberAssigner
+    {
+        static int _nextNumber = 0;
+        public static int GetNextNumber()
+        { 
+            return _nextNumber++;
+        }
+    }
+}
